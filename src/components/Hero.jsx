@@ -14,10 +14,17 @@ const Hero = () => {
         <img src="/title.png" alt="MacBook Title" />
       </div>
 
-      <video ref={videoRef} src="/videos/hero.mp4" autoPlay muted playsInline />
-
+      <video
+        ref={videoRef}
+        src="/videos/hero.mp4"
+        autoPlay
+        muted
+        playsInline
+        poster="/images/hero-poster.jpg"
+        onError={(e) => console.error("Video failed to load", e)}
+        aria-label="MacBook Pro hero animation"
+      />
       <button>Buy</button>
-
       <p>From $1599 or $133/mo for 12 months</p>
     </section>
   );
